@@ -1,0 +1,10 @@
+path: C:/Users/singh/OneDrive/Documents/Visual Resume Parser/Yolo_test/combined_tools_dataset
+
+train: images
+val: images
+
+names:
+  0: hand
+  1: hammer
+  2: screwdriver
+  3: wrench
