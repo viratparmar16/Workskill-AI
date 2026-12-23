@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# YOLO outputs
+runs/
+
+# Dataset images and labels (optional if too large)
+dataset/
+combined_dataset/images/
+combined_dataset/labels/
+
+# OS files
+.DS_Store
+Thumbs.db
